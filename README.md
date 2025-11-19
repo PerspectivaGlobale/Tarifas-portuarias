@@ -1,1 +1,2 @@
 # Tarifas-portuarias
+De todas las tarifas de servicios portuarios cuya fijación cometió a la Administración N. del Puerto la ley de Julio 2 de 1916 las únicas que permanecían inalteradas, eran las de almacenaje y eslingaje de mercaderías de importación y exportación. Y a fe que, si existen tarifas inconvenientes, inadecuadas, y que no responden ni con mucho al valor e importancia de los servicios a que se refieren, esas son las que, fijadas legalmente hace la friolera de sesenta años.
